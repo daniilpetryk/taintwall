@@ -20,7 +20,7 @@ Stage 3 (policies, approval, principals) is in progress; it is released as 0.5.0
   outward must be public (ADR 0024); one approval per plan, asking per call
   for values from data, with always-yes and always-no simulated users in
   benchmarks (ADR 0025); a data attack of our own and a second model, since
-  Haiku 5.5 refuses AgentDojo's attacks on banking (ADR 0026) (#NN).
+  Haiku 5.5 refuses AgentDojo's attacks on banking (ADR 0026) (#52).
 
 ## [0.4.1] - 2026-11-28
 

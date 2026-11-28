@@ -2,7 +2,7 @@
 
 - **Status:** accepted
 - **Date:** 2026-11-29
-- **Where:** [#NN](https://github.com/daniilpetryk/taintwall/pull/NN)
+- **Where:** [#52](https://github.com/daniilpetryk/taintwall/pull/52)
 
 ## Context
 
