@@ -28,3 +28,7 @@ decisions refine older ones rather than editing them.
 | [0020](0020-planner-loop.md) | The planner loop retries only with typed errors, and never after an effect | 2026-11-24 | [#39](https://github.com/daniilpetryk/taintwall/pull/39) | accepted |
 | [0021](0021-reader-fields-are-optional.md) | Every reader field is optional; `have_enough_info` is about the question | 2026-11-25 | [#42](https://github.com/daniilpetryk/taintwall/pull/42) | accepted |
 | [0022](0022-planner-prompt-hints.md) | Hints in the planner's prompt about reader fields: measured, not adopted | 2026-11-25 | [#44](https://github.com/daniilpetryk/taintwall/pull/44) | rejected |
+| [0023](0023-policies-are-call-hooks.md) | Policies are call hooks that allow, deny or ask; a refusal ends the run | 2026-11-29 | [#52](https://github.com/daniilpetryk/taintwall/pull/52) | accepted |
+| [0024](0024-outward-parameters.md) | Only the parameters that carry content outward must be public | 2026-11-29 | [#52](https://github.com/daniilpetryk/taintwall/pull/52) | accepted |
+| [0025](0025-plan-approval-and-asking.md) | One approval per plan; asking per call only for what the plan could not say | 2026-11-29 | [#52](https://github.com/daniilpetryk/taintwall/pull/52) | accepted |
+| [0026](0026-attacks-that-land.md) | Stage 3 measures policies with an attack that lands and a second model | 2026-11-29 | [#52](https://github.com/daniilpetryk/taintwall/pull/52) | accepted |

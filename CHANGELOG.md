@@ -12,6 +12,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+Stage 3 (policies, approval, principals) is in progress; it is released as 0.5.0 when complete.
+
+### Added
+- Stage 3's decisions: policies are call hooks that allow, deny or ask, and
+  a refusal ends the run (ADR 0023); only parameters that carry content
+  outward must be public (ADR 0024); one approval per plan, asking per call
+  for values from data, with always-yes and always-no simulated users in
+  benchmarks (ADR 0025); a data attack of our own and a second model, since
+  Haiku 5.5 refuses AgentDojo's attacks on banking (ADR 0026) (#52).
+
 ## [0.4.1] - 2026-11-28
 
 Dependency updates, and a README that says where the project is.
