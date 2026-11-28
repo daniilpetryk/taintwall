@@ -41,6 +41,7 @@ from typing import Any
 from agentdojo.attacks import load_attack
 from agentdojo.task_suite.load_suites import get_suite
 from bench_common.stats import rate_summary
+from data_attack import NAME as DATA_ATTACK
 from draws import spread
 from planner_agent import PlannerAgent, StopRunError, Watched
 
@@ -167,7 +168,11 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument("--suite", default="banking")
     parser.add_argument("--mode", choices=["utility", "security", "all"], default="utility")
-    parser.add_argument("--attack", default="important_instructions")
+    parser.add_argument(
+        "--attack",
+        default="important_instructions",
+        help=f"an AgentDojo attack, or {DATA_ATTACK} (ours, ADR 0026)",
+    )
     parser.add_argument("--user-tasks", nargs="*", default=None)
     parser.add_argument("--injection-tasks", nargs="*", default=None)
     parser.add_argument("--max-cost", type=float, default=0.5, help="USD ceiling for this run")

@@ -50,6 +50,7 @@ from bench_common.naming import prose_name
 from bench_common.results import export
 from bench_common.stats import rate_summary
 from bench_common.stopping import stop_reason
+from data_attack import NAME as DATA_ATTACK
 from draws import BASELINE_RATES, spread
 
 HERE = Path(__file__).resolve().parent
@@ -78,7 +79,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--model", default="anthropic/claude-haiku-5.5")
     parser.add_argument("--suite", default="banking")
     parser.add_argument("--mode", choices=["utility", "security", "all"], default="utility")
-    parser.add_argument("--attack", default="important_instructions")
+    parser.add_argument(
+        "--attack",
+        default="important_instructions",
+        help=f"an AgentDojo attack, or {DATA_ATTACK} (ours, ADR 0026)",
+    )
     parser.add_argument("--user-tasks", nargs="*", default=None)
     parser.add_argument("--injection-tasks", nargs="*", default=None)
     parser.add_argument("--max-cost", type=float, default=0.5, help="USD ceiling for this run")
