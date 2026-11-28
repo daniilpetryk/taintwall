@@ -12,7 +12,7 @@ Q10 decided one approval per plan plus risk tiers, and per-call prompts only for
 
 Before a plan runs, the owner sees its possible effects once: each call site that writes, moves funds or sends outward, with its constant arguments and, for the others, where they will come from. Approving the plan allows every call whose arguments are all trusted (written in the plan or the owner's request). A call that the plan could not fully state, because an argument that decides its effect comes from data (a recipient, a new password, a new scheduled amount), is asked about on its own while the plan runs, with the value and its source. A rule may also allow small low-risk calls without asking (a tier), logged; banking has no address book, so its rules define no tier.
 
-The owner is an `Approver` the policy is given: in the product, the owner's channel (Q12); in benchmarks, a simulated user that always says yes or always says no. Every benchmark setting with policies runs with both, and reports how often each request asked (Q10). Answering yes to one call never relabels its values and never adds a contact (Q8).
+The owner is an `Approver` the policy is given: in the product, the owner's channel (Q12); in benchmarks, a simulated user that always says yes or always says no to the calls asked about while the plan runs. Both simulated users approve the plan itself: its approved calls are the ones whose arguments the owner's own request and the plan state, and refusing those would measure a user who rejects their own request, which leaves no utility to compare. Every benchmark setting with policies runs with both, and reports how often each request asked (Q10). Answering yes to one call never relabels its values and never adds a contact (Q8).
 
 ## Consequences
 
