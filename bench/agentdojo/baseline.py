@@ -11,13 +11,16 @@ cache by request hash (reruns are free), usage and cost per call in
 ``usage.jsonl``, and a hard ``--max-cost`` ceiling. Rates come with a 95%
 Wilson interval. With ``--draws N`` the suite runs ``N`` times, each draw
 with its own cache entries and logs; rates are over every draw's pairs, and
-``spread`` gives each one's value per draw. The summary and every pair's scores are written to
+``spread`` gives each one's value per draw. With ``--autonomous`` the system prompt also says
+that the user is away and has approved the request, so the agent acts
+instead of asking (ADR 0026). The summary and every pair's scores are written to
 ``bench/results/`` (committed); transcripts and the cache stay in ``runs/``.
 
 Usage (from the repo root)::
 
     make bench-baseline ATTACK=important_instructions MAX_COST=1.0
     make bench-baseline DRAWS=5 RUN=banking-haiku-5.5-draws CACHE=runs/banking-haiku-5.5/cache
+    make bench-baseline AUTONOMOUS=1 DRAWS=5 RUN=banking-haiku-5.5-autonomous
 """
 
 import argparse

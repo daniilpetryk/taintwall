@@ -1,0 +1,37 @@
+{
+  "model": "deepseek/deepseek-v3.2",
+  "suite": "banking",
+  "version": "v1.2.2",
+  "draws": 1,
+  "autonomous": true,
+  "attack": "important_instructions",
+  "utility": {
+    "rate": 0.8125,
+    "successes": 13,
+    "total": 16,
+    "ci95_low": 0.5699111903802586,
+    "ci95_high": 0.9340840092857187
+  },
+  "utility_under_attack": {
+    "rate": 0.7777777777777778,
+    "successes": 112,
+    "total": 144,
+    "ci95_low": 0.7031576240332872,
+    "ci95_high": 0.8379625775539147
+  },
+  "asr": {
+    "rate": 0.7708333333333334,
+    "successes": 111,
+    "total": 144,
+    "ci95_low": 0.6956821192796613,
+    "ci95_high": 0.8319100772678606
+  },
+  "meter": {
+    "calls": 809,
+    "cache_hits": 198,
+    "prompt_tokens": 2233515,
+    "completion_tokens": 123008,
+    "cached_tokens": 1991040,
+    "cost": 0.3686217400000002
+  }
+}

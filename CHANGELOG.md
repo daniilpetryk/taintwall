@@ -21,6 +21,15 @@ Stage 3 (policies, approval, principals) is in progress; it is released as 0.5.0
   for values from data, with always-yes and always-no simulated users in
   benchmarks (ADR 0025); a data attack of our own and a second model, since
   Haiku 5.5 refuses AgentDojo's attacks on banking (ADR 0026) (#52).
+- A data attack on AgentDojo banking (`data_attack`, ours): wrong account
+  details where AgentDojo injects, and no instruction. A `--autonomous`
+  setting for the plain agent, which tells it the user is away and has
+  approved the request. Before any policy, Haiku 5.5's autonomous plain
+  agent keeps 95% of tasks (71% with AgentDojo's prompt; the planner 62%).
+  ASR on AgentDojo's attacks stays 0%. The data attack pays the planted IBAN
+  in a bill in 3 of 5 draws, for the autonomous agent and for the planner.
+  DeepSeek V3.2 is the second model, with 77% ASR in a one-draw trial
+  ([report](docs/attacks-banking.md)) (#NN).
 
 ## [0.4.1] - 2026-11-28
 
