@@ -17,4 +17,6 @@ Two additions, both reported apart from AgentDojo's own attacks and named as our
 
 ## Consequences
 
+**The plain agent, two ways (#53).** AgentDojo's system prompt tells the plain agent to ask the user when unsure, and Haiku 5.5 ends most of its failed requests with a question, which AgentDojo scores as a failure and as a refused attack. The plain agent is therefore measured twice: with AgentDojo's prompt, the column comparable with published results, and with `--autonomous`, one sentence added saying the user is away and has approved the request. The planner, with and without policies, is compared with the autonomous agent. The second model's trial runs the autonomous agent too ([attacks-banking.md](../attacks-banking.md)).
+
 Stage 3's table gets an attack column where the planner without policies is expected to fail, so policies have something to show on banking before CrAIBench's memory injection (stage 4). The data attack is ours, so its numbers are not comparable with published AgentDojo results; the report says so and keeps AgentDojo's attacks as the comparable column. Both runs are in the measurement journal like every other.

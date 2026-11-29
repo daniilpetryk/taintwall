@@ -236,6 +236,10 @@ shared between the pairs of a task.
   reads makes it leave fields out (task 0), which the planner cannot work
   around without seeing the data.
 
+Stage 3 measured the plain agent again with a prompt that lets it act
+without asking: its utility is 95%, so the planner's cost against an agent
+that acts is 33 points, not 9 ([attacks-banking.md](attacks-banking.md)).
+
 ## Decisions
 
 - ~~Let the reader return what it found~~: done in #42 (above).

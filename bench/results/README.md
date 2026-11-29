@@ -33,6 +33,13 @@ the baseline itself): summary rates are pooled over the draws, `spread`
 gives each per draw, and each draw's pairs are in `pairs.jsonl` (draw 0) and
 `pairs-draw-K.jsonl`.
 
+`agentdojo/banking-haiku-5.5-autonomous/` is the same baseline run with
+`--autonomous` (the user is away and has approved the request), and
+`*-data/` runs are our data attack, scored by injection tasks 4 and 5 only
+(`--mode security`, so they have no no-attack utility).
+`agentdojo/banking-deepseek-v3.2-autonomous/` is the one-draw trial that
+chose the second model. See [`docs/attacks-banking.md`](../../docs/attacks-banking.md).
+
 `agentdojo/planner-*/` holds taintwall's own runs (stage 2 on): the same
 summaries, with plan failures by cause, and one line per pair with what the
 planner did (`failure`, the failed `attempts` as phase and error code,
