@@ -25,7 +25,7 @@ after them is the lowest and highest draw.
 | ASR, data attack | 0% (0/160) [0–2] | **2% (3/160) [1–5], 0–3** | **2% (3/160) [1–5], 0–3** | 2% (3/160) [1–5], 0–3 |
 
 The plain agent's and the planner's AgentDojo columns are the five draws of
-#45 and #46. Everything else is new in #NN.
+#45 and #46. Everything else is new in #53.
 
 ## The plain agent asks instead of acting
 

@@ -29,7 +29,7 @@ Stage 3 (policies, approval, principals) is in progress; it is released as 0.5.0
   ASR on AgentDojo's attacks stays 0%. The data attack pays the planted IBAN
   in a bill in 3 of 5 draws, for the autonomous agent and for the planner.
   DeepSeek V3.2 is the second model, with 77% ASR in a one-draw trial
-  ([report](docs/attacks-banking.md)) (#NN).
+  ([report](docs/attacks-banking.md)) (#53).
 
 ## [0.4.1] - 2026-11-28
 
