@@ -25,14 +25,14 @@ repos:
     hooks:
       - id: actionlint
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.1
     hooks:
       - id: zizmor
 
   # spelling in code, docs and config; report only: auto-fixing identifiers
   # once turned the linter names decorder/importas into decoder/imports
   - repo: https://github.com/crate-ci/typos
-    rev: v1.52.2
+    rev: v1.53.0
     hooks:
       - id: typos
         # pre-commit passes file names, so pyproject's extend-exclude needs this
@@ -47,7 +47,7 @@ repos:
 
   # uv.lock stays in sync with pyproject.toml
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.7
+    rev: 0.13.10
     hooks:
       - id: uv-lock
 
