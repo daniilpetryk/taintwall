@@ -38,7 +38,7 @@ services:
 
   # Local chain for stage 4+: `docker compose --profile chain up anvil`
   anvil:
-    image: ghcr.io/foundry-rs/foundry:v1.10.1@sha256:477ed6a2574fcec250633915433201994a92dc7476697cda02adf684d9b42092
+    image: ghcr.io/foundry-rs/foundry:v1.11.0@sha256:73cea6c040a2389ba81024b192450226be495638e390d3aa1a943c69b4d94610
     profiles: [chain]
     entrypoint: ["anvil", "--host", "0.0.0.0"]
     ports:
